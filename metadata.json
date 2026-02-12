@@ -1,0 +1,8 @@
+{
+  "name": "Ramesh & Co.",
+  "description": "A comprehensive e-commerce platform inspired by Flipkart, featuring an AI assistant, advanced filtering, admin dashboard, and full checkout flow.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
